@@ -1,5 +1,5 @@
-English 1000 — A0-A1
+English 1000 PRO — PWA package
 
-Ашу: index.html файлын Chrome арқылы ашыңыз.
-IPA және америкалық айтылым үшін сөз карточкасындағы “Cambridge IPA + аудио” батырмасын басыңыз. Cambridge парақшасында US нұсқасын таңдаңыз.
-Интернет қажет.
+GitHub Pages: upload all files and folders from this directory to the repository root. Then enable Settings > Pages > Deploy from a branch > main > /(root). Open the published HTTPS URL in Chrome and choose Install app / Add to Home screen.
+
+Service worker enables offline caching after the first successful visit.
